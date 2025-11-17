@@ -1,6 +1,7 @@
 import { Player } from './player.js';
 import { Map as GameMap } from './map.js';
-import { startChoppingCycle, startGatheringCycle } from './behaviors/chopping.js';
+import { startChoppingCycle } from './behaviors/chopping.js';
+import { startGatheringCycle } from './behaviors/gathering.js';
 import { AudioManager } from './audio-manager.js';
 import { PLAYER_STATE } from './player-state.js';
 import { Camera } from './game/camera.js';
